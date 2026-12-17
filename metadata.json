@@ -1,0 +1,5 @@
+{
+  "name": "Mobile Sales Data Analysis Dashboard",
+  "description": "Interactive dashboard for analyzing mobile sales, brands, regions, prices and specifications.",
+  "requestFramePermissions": []
+}

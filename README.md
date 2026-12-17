@@ -1,11 +1,23 @@
-<div align="center">
+# Mobile Sales Data Analytics
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Overview
+Analyzed mobile sales data to identify sales trends and customer preferences.
 
-  <h1>Built with AI Studio</h2>
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+## Streamlit
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Features
+- Sales trend analysis
+- Brand-wise comparison
+- Revenue visualization
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Dataset
+Mobile sales dataset
 
-</div>
+## Author
+A. Yugandhar
